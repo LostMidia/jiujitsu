@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>1º Campeonato de Jiu-Jitsu do IFTO</title>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="banner-container">
+            <img src="banner-ifto.jpg" alt="Banner 1º Campeonato de Jiu-Jitsu do IFTO" class="banner-img">
+        </div>
+        <div class="header-text">
+            <h1>IFBJJ</h1>
+            <p>Primeiro Campeonato de Jiu-Jitsu do IFTO</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="regras-section">
+            <div class="section-container">
+                <h2>Regras do Campeonato</h2>
+                <p class="section-subtitle">Confira o regulamento oficial baseado nas normas da ACDJJ</p>
+                
+                <ul class="regras-lista">
+                    <li class="regra-card">
+                        <p><strong>Vínculo com o IFTO:</strong> Todos os atletas inscritos devem possuir vínculo ativo com o Instituto Federal do Tocantins (estudantes regularmente matriculados em cursos técnicos, de graduação ou pós-graduação, além de servidores docentes e técnico-administrativos, caso a organização opte por categoria aberta).</p>
+                    </li>
+                    <li class="regra-card">
+                        <p><strong>Comprovação Documental:</strong> É obrigatória a apresentação de documento oficial com foto e comprovante de matrícula atualizado (emitido pelo SUAP/SIGAA) no ato da pesagem e credenciamento.</p>
+                    </li>
+                    <li class="regra-card">
+                        <p><strong>Atestado e Responsabilidade:</strong> Todos os competidores devem assinar o Termo de Responsabilidade Física. Para atletas menores de 18 anos (comum nos cursos técnicos integrados), é obrigatória a autorização formal assinada pelos pais ou responsáveis legais.</p>
+                    </li>
+                    <li class="regra-card">
+                        <p><strong>Divisão por Graduação (Faixas):</strong> Os atletas serão divididos conforme sua graduação oficial (Branca, Azul, Roxa, Marrom e Preta). Caso não haja quórum mínimo (mínimo de 2 atletas) em faixas mais avançadas, a organização poderá unificar categorias mediante acordo prévio.</p>
+                    </li>
+                    <li class="regra-card">
+                        <p><strong>Divisão por Idade:</strong> As chaves serão divididas em Juvenil (16 e 17 anos — estudantes do ensino médio integrado) e Adulto (18 anos ou mais).</p>
+                    </li>
+                    <li class="regra-card">
+                        <p><strong>Divisão por Peso (Padrão Oficial):</strong> As categorias seguirão a tabela oficial do Jiu-Jitsu esportivo (Galo, Pluma, Pena, Leve, Médio, Meio-Pesado, Pesado, Super-Pesado e Pesadíssimo), divididas nos naipes Masculino e Feminino.</p>
+                    </li>
+                    <li class="regra-card">
+                        <p><strong>Regra da Pesagem Oficial:</strong> A pesagem será realizada no dia do evento, já utilizando o kimono (uniforme completo). Haverá uma tolerância máxima de 500g no peso limite da categoria; o atleta que exceder o limite será desclassificado da chave.</p>
+                    </li>
+                    <li class="regra-card">
+                        <p><strong>Especificação do Kimono:</strong> O kimono deve ser confeccionado em algodão (ou tecido trançado similar), nas cores branca, azul royal ou preta, sem rasgos, em bom estado de conservação e limpo. É proibido misturar cores de paletó e calça (ex: calça preta com paletó branco).</p>
+                    </li>
+                    <li class="regra-card">
+                        <p><strong>Duração dos Combates:</strong> O tempo de luta seguirá o padrão técnico por faixa: 5 minutos para Faixa Branca e Juvenil; 6 minutos para Faixa Azul; 7 minutos para Faixa Roxa; 8 minutos para Faixa Marrom; e 10 minutos para Faixa Preta.</p>
+                    </li>
+                    <li class="regra-card">
+                        <p><strong>Sistema de Pontuação:</strong> A pontuação segue o critério padrão da ACDJJ/CBJJ:</p>
+                        <div class="pontuacao-destaque">
+                            <span><strong>4 pontos:</strong> Montada, Montada pelas costas e Pegada pelas costas (com os dois ganchos).</span>
+                            <span><strong>3 pontos:</strong> Passagem de guarda.</span>
+                            <span><strong>2 pontos:</strong> Queda, Raspagem e Joelho na barriga.</span>
+                            <span><em>Vantagens e Punições serão utilizadas como critérios de desempate em caso de igualdade no placar.</em></span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="section-container">
+                <div class="contact-container">
+                    <h2>Entre em contato conosco</h2>
+                    <p>Dúvidas sobre inscrições, categorias ou regulamento? Envie sua mensagem.</p>
+                    
+                    <form action="#" method="POST" class="contact-form">
+                        <div class="form-group">
+                            <label for="nome">Nome completo</label>
+                            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Seu email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="assunto">Assunto</label>
+                            <select id="assunto" name="assunto" required>
+                                <option value="" disabled selected>Selecione um Assunto</option>
+                                <option value="inscricao">Dúvida sobre Inscrição</option>
+                                <option value="duvida">Dúvida ou Sugestão</option>
+                                <option value="parceria">Proposta de Parceria</option>
+                                <option value="outro">Outros Assuntos</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva aqui sua mensagem..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
